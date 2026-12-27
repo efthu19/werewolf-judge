@@ -1,0 +1,9 @@
+{
+  "name": "狼人殺自動法官",
+  "short_name": "狼人殺法官",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d14",
+  "theme_color": "#0b0d14"
+}
